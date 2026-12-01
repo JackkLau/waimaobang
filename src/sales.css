@@ -1,0 +1,232 @@
+.sales-page {
+  min-width: 0;
+  color: #20354b;
+}
+.sales-groups,
+.sales-actions,
+.sales-title,
+.sales-stages {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.sales-groups {
+  margin: 0 0 16px;
+}
+.sales-groups button,
+.sales-sub button {
+  background: #fff;
+  color: #4a6076;
+  border: 1px solid #dae3ef;
+  border-radius: 7px;
+  cursor: pointer;
+  font: inherit;
+  font-size: 13px;
+  padding: 8px 14px;
+}
+.sales-groups button[aria-pressed='true'],
+.sales-sub button[aria-pressed='true'] {
+  background: #eaf1ff;
+  color: #2257b6;
+  border-color: #afc6ed;
+}
+.sales-body {
+  display: grid;
+  grid-template-columns: 155px minmax(0, 1fr);
+  align-items: start;
+  gap: 14px;
+  margin-top: 12px;
+}
+.sales-sub,
+.sales-panel {
+  border: 1px solid #dce5ef;
+  border-radius: 10px;
+  background: #fff;
+  padding: 13px;
+}
+.sales-sub {
+  display: grid;
+  gap: 4px;
+}
+.sales-sub button {
+  border: 0;
+  text-align: left;
+  padding: 9px;
+}
+.sales-panel {
+  padding: 18px;
+  overflow: hidden;
+}
+.sales-title {
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+.sales-panel h2 {
+  font-size: 18px;
+  color: #233952;
+  margin: 0;
+}
+.sales-panel > .ant-input-affix-wrapper {
+  max-width: 360px;
+  margin: 8px 0 15px;
+}
+.sales-special > p,
+.sales-panel summary,
+.sales-editor {
+  color: #52657b;
+  font-size: 14px;
+}
+.sales-file {
+  display: grid;
+  margin: 13px 0;
+}
+.sales-form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin: 15px 0;
+}
+.sales-form-grid label,
+.sales-special > label,
+.sales-editor > label,
+.sales-output label {
+  display: grid;
+  gap: 5px;
+  font-size: 13px;
+  color: #4c607c;
+  min-width: 0;
+}
+.sales-form-grid .wide {
+  grid-column: 1/-1;
+}
+.sales-editor input,
+.sales-editor textarea,
+.sales-output input {
+  width: 100%;
+  min-height: 36px;
+  border: 1px solid #d3deeb;
+  border-radius: 6px;
+  padding: 7px;
+  font: inherit;
+  color: #26394f;
+}
+.sales-editor textarea {
+  resize: vertical;
+}
+.sales-editor .ant-select,
+.sales-form-grid .ant-select {
+  width: 100%;
+}
+.sales-output {
+  margin: 12px 0;
+  padding: 12px 14px;
+  background: #f2f6fc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.sales-output > label {
+  display: flex;
+  align-items: center;
+  margin-top: 5px;
+}
+.sales-output input {
+  width: 100px;
+}
+.sales-actions,
+.sales-special > .ant-btn {
+  margin: 12px 0;
+}
+.sales-intake,
+.sales-archive {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #e6ecf4;
+  padding: 10px 0;
+}
+.sales-intake button {
+  background: none;
+  border: 0;
+  cursor: pointer;
+  color: #285de8;
+}
+.sales-snapshot {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #f6f8fb;
+  padding: 12px;
+}
+.sales-editor dl > div {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 9px;
+  padding: 4px 0;
+}
+.sales-editor dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.sales-editor details {
+  padding: 8px 0;
+}
+.sales-stages .ant-tag {
+  cursor: pointer;
+}
+.sales-page .ant-alert {
+  margin: 10px 0;
+}
+@media (max-width: 800px) {
+  .sales-body {
+    grid-template-columns: 1fr;
+  }
+  .sales-sub {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  .sales-sub button {
+    font-size: 12px;
+  }
+  .sales-panel {
+    padding: 12px;
+  }
+}
+@media (max-width: 520px) {
+  .sales-form-grid {
+    grid-template-columns: 1fr;
+  }
+  .sales-groups button {
+    padding: 6px 8px;
+  }
+}
+.sales-tier > div {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 7px;
+}
+.sales-tier input {
+  max-width: 170px;
+}
+
+.sales-guide-button {
+  margin: 0 0 12px;
+}
+.sales-guide h3 {
+  font-size: 16px;
+  color: #243b55;
+  margin: 22px 0 8px;
+}
+.sales-guide p,
+.sales-guide li {
+  font-size: 14px;
+  color: #4c6076;
+  line-height: 1.7;
+}
+.sales-guide ol {
+  padding-left: 1.3rem;
+}
+.sales-guide li {
+  margin-bottom: 7px;
+}

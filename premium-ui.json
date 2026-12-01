@@ -1,0 +1,17 @@
+{
+  "profile": "product-admin",
+  "sourceRoots": [
+    "src"
+  ],
+  "canonicalMap": "UX-CONTRACT.md",
+  "requiredCapabilities": [
+    "Select/Listbox",
+    "Date",
+    "Form",
+    "CRUD"
+  ],
+  "ownership": {
+    "Select/Listbox": "Ant Design in the workspace; native in the mobile buyer catalog",
+    "Date": "native"
+  }
+}

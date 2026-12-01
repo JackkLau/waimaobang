@@ -1,0 +1,45 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: waimaobang
+      POSTGRES_USER: waimaobang
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?请在 .env 中设置数据库密码}
+    volumes:
+      - trade_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U waimaobang -d waimaobang"]
+      interval: 3s
+      timeout: 3s
+      retries: 25
+  api:
+    build:
+      context: .
+      target: api
+    environment:
+      DATABASE_URL: host=db port=5432 user=waimaobang dbname=waimaobang sslmode=disable
+      PGPASSWORD: ${POSTGRES_PASSWORD:?请在 .env 中设置数据库密码}
+      WORKSPACE_PASSWORD: ${WORKSPACE_PASSWORD:?请在 .env 中设置团队密码}
+      WORKSPACE_NAME: ${WORKSPACE_NAME:-外贸业务团队}
+      SEED_DEMO: ${SEED_DEMO:-false}
+      SESSION_COOKIE_SECURE: ${SESSION_COOKIE_SECURE:-false}
+      TZ: Asia/Hong_Kong
+    depends_on:
+      db:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/api/health"]
+      interval: 4s
+      timeout: 3s
+      retries: 20
+  web:
+    build:
+      context: .
+      target: web
+    ports:
+      - "127.0.0.1:${WEB_PORT:-5173}:80"
+    depends_on:
+      api:
+        condition: service_healthy
+volumes:
+  trade_data:

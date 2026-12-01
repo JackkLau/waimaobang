@@ -1,0 +1,277 @@
+.wg-page {
+  color: #1c2b42;
+  min-width: 0;
+}
+.wg-page button:focus-visible,
+.wg-drawer button:focus-visible {
+  outline: 3px solid #4582de;
+  outline-offset: 2px;
+}
+.wg-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 0 24px;
+}
+.wg-heading h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: -0.055em;
+}
+.wg-heading p,
+.wg-summary {
+  color: #617086;
+  line-height: 1.65;
+}
+.wg-heading p {
+  margin: 6px 0 0;
+  font-size: 14px;
+}
+.wg-panel {
+  background: white;
+  border: 1px solid #dfe5ed;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.wg-toolbar,
+.wg-panel-label,
+.wg-filters,
+.wg-row,
+.wg-template-label,
+.wg-drawer-intro,
+.wg-drawer h3,
+.wg-output,
+.wg-attachment {
+  display: flex;
+  align-items: center;
+}
+.wg-toolbar {
+  justify-content: space-between;
+  gap: 18px;
+  padding: 22px 24px 12px;
+}
+.wg-panel-label {
+  gap: 9px;
+  color: #1b3456;
+}
+.wg-panel-label > svg {
+  color: #386ae0;
+}
+.wg-panel-label h2 {
+  font-size: 17px;
+  margin: 0;
+}
+.wg-search.ant-input-affix-wrapper {
+  max-width: 270px;
+}
+.wg-search .ant-input-prefix {
+  margin-right: 6px;
+  color: #718097;
+}
+.wg-filters {
+  gap: 5px;
+  padding: 0 24px 14px;
+  flex-wrap: wrap;
+}
+.wg-filters button {
+  appearance: none;
+  font: inherit;
+  font-size: 13px;
+  border: 0;
+  border-radius: 5px;
+  background: transparent;
+  color: #58687e;
+  padding: 6px 11px;
+  cursor: pointer;
+}
+.wg-filters button[aria-pressed='true'] {
+  background: #eaf1ff;
+  color: #265dcc;
+  font-weight: 600;
+}
+.wg-list {
+  border-top: 1px solid #e5eaf1;
+  padding: 0 24px;
+}
+.wg-row {
+  width: 100%;
+  gap: 16px;
+  border: 0;
+  border-bottom: 1px solid #e7ecf2;
+  cursor: pointer;
+  background: white;
+  padding: 20px 0;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+}
+.wg-row:last-child {
+  border-bottom: 0;
+}
+.wg-row:hover .wg-text strong {
+  color: #275dcb;
+}
+.wg-icon {
+  width: 43px;
+  height: 43px;
+  border-radius: 10px;
+  background: #eaf1ff;
+  color: #3869d6;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.wg-text {
+  flex: 1;
+  min-width: 0;
+}
+.wg-text small {
+  font-size: 12px;
+  color: #63738b;
+}
+.wg-text strong {
+  display: block;
+  font-size: 16px;
+  margin-top: 2px;
+  font-weight: 650;
+}
+.wg-text p,
+.wg-attachment p,
+.wg-output p,
+.wg-steps p {
+  font-size: 13px;
+  line-height: 1.65;
+  color: #586980;
+  margin: 4px 0 0;
+}
+.wg-template-label {
+  gap: 6px;
+  font-size: 12px;
+  color: #516783;
+  white-space: nowrap;
+}
+.wg-arrow {
+  color: #637991;
+}
+.wg-empty {
+  text-align: center;
+  padding: 38px 0;
+}
+.wg-drawer-intro {
+  gap: 10px;
+  color: #48668b;
+  font-size: 13px;
+}
+.wg-drawer h2 {
+  font-size: 24px;
+  line-height: 1.4;
+  color: #1e354f;
+  letter-spacing: -0.04em;
+  margin: 17px 0 8px;
+}
+.wg-summary {
+  margin: 0;
+}
+.wg-drawer h3 {
+  gap: 7px;
+  font-size: 16px;
+  color: #233d5d;
+  margin: 25px 0 14px;
+}
+.wg-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.wg-steps li {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  margin-bottom: 17px;
+}
+.wg-steps li > span {
+  border: 1px solid #cedcf5;
+  background: #f1f5ff;
+  color: #2d60b8;
+  font:
+    600 12px/22px ui-monospace,
+    monospace;
+  text-align: center;
+  width: 24px;
+  height: 24px;
+  flex: none;
+  border-radius: 50%;
+}
+.wg-steps strong,
+.wg-output strong,
+.wg-attachment strong {
+  color: #24374d;
+  font-size: 14px;
+}
+.wg-output {
+  align-items: flex-start;
+  gap: 9px;
+  background: #edf6f1;
+  border-radius: 8px;
+  padding: 14px;
+}
+.wg-output > svg {
+  color: #287657;
+  margin-top: 2px;
+  flex: none;
+}
+.wg-output p {
+  margin-top: 1px;
+  color: #426552;
+}
+.wg-attachment {
+  justify-content: space-between;
+  gap: 12px;
+  border: 1px solid #dce5f1;
+  border-radius: 8px;
+  padding: 14px;
+}
+.wg-attachment p {
+  font-size: 12px;
+}
+@media (max-width: 760px) {
+  .wg-template-label {
+    display: none;
+  }
+  .wg-toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 13px;
+  }
+  .wg-search.ant-input-affix-wrapper {
+    max-width: none;
+  }
+  .wg-toolbar {
+    padding: 17px 16px 13px;
+  }
+  .wg-filters {
+    padding: 0 16px 12px;
+  }
+  .wg-list {
+    padding: 0 16px;
+  }
+  .wg-row {
+    gap: 11px;
+    padding: 16px 0;
+  }
+  .wg-icon {
+    width: 35px;
+    height: 35px;
+  }
+  .wg-heading {
+    margin-bottom: 17px;
+  }
+  .wg-heading h1 {
+    font-size: 25px;
+  }
+  .wg-text p {
+    font-size: 12px;
+  }
+}

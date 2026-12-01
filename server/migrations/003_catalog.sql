@@ -1,0 +1,7 @@
+INSERT INTO products(id,sku,name,name_zh,category,description,image,moq,unit,price,currency,display_order) VALUES
+('tumbler','DW-001','Double-Wall Stainless Steel Tumbler','双层不锈钢随行杯','Drinkware','A 500 ml insulated steel tumbler with a powder-coated finish and a splash-resistant lid. Custom colors and laser engraving available.','/products/tumbler.jpg',300,'piece',6.80,'USD',1),
+('tote','BG-002','Canvas Market Tote','帆布购物袋','Bags','A reusable heavyweight cotton canvas tote with reinforced handles and a generous print area for retail and promotional collections.','/products/tote.jpg',500,'piece',3.25,'USD',2),
+('mug','DW-003','Glazed Stoneware Mug','釉面炻瓷马克杯','Drinkware','A 350 ml stoneware mug with a satin glaze and a comfortable handle. Supplied in individual protective cartons.','/products/mug.jpg',480,'piece',4.60,'USD',3),
+('board','KD-004','Bamboo Serving Board','竹制餐板','Kitchen & Dining','A smooth bamboo serving board for everyday presentation, with a hanging hole and space for custom engraving.','/products/board.jpg',300,'piece',5.40,'USD',4),
+('towels','TX-005','Linen Tea Towels','亚麻厨房巾','Textiles','A set of two woven linen-blend tea towels with hanging loops. Available with private-label packaging.','/products/towels.jpg',400,'set',4.90,'USD',5),
+('jar','KD-006','Glass Storage Jar','玻璃储物罐','Kitchen & Dining','A clear 750 ml glass jar with a fitted bamboo lid, designed for pantry assortments and refill stores.','/products/jar.jpg',600,'piece',2.85,'USD',6);

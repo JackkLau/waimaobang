@@ -1,0 +1,50 @@
+ALTER TABLE domestic_suppliers
+    ADD COLUMN primary_category text NOT NULL DEFAULT '其他',
+    ADD COLUMN contact_method text NOT NULL DEFAULT '公开联系页面';
+
+UPDATE domestic_suppliers AS supplier
+SET primary_category = channels.category, contact_method = channels.method
+FROM (VALUES
+    ('yiwu-yunan', '家居日用', '义乌购商铺联系入口'),
+    ('yiwu-zhuochen', '家居日用', '义乌购商铺联系入口'),
+    ('yiwu-hewei', '餐厨用品', '企业官网业务入口'),
+    ('yiwu-weibo', '文具纸品', '企业官网联系页'),
+    ('yiwu-huaben', '服饰纺织', '义乌购商铺联系入口'),
+    ('yiwu-yiwugo', '综合采购', '义乌购市场及商铺目录'),
+    ('hebei-tianshangxing', '箱包皮具', '品牌官网联系页'),
+    ('hebei-shangpin', '家居纺织', '企业官网联系页'),
+    ('hebei-juji', '餐厨用品', '企业官网业务入口'),
+    ('hebei-sanxia', '餐厨用品', '企业官网联系页'),
+    ('hebei-boyu', '餐厨用品', '企业官网联系页'),
+    ('hebei-tangshan-ceramics-directory', '餐厨用品', '唐山市陶瓷协会企业会员名录'),
+    ('shenzhen-fullink', '消费电子', '企业官网联系页'),
+    ('shenzhen-aoni', '消费电子', '企业官网联系页'),
+    ('shenzhen-fenda', '消费电子', '企业官网联系页'),
+    ('shenzhen-rapoo', '消费电子', '品牌官网联系页'),
+    ('shenzhen-yuto', '包装印刷', '企业官网联系页'),
+    ('shenzhen-lianchuang', '家用电器', '集团官网联系页'),
+    ('shenzhen-gifts-fair', '综合采购', '展会主办方的展商目录与买家服务'),
+    ('dehua-shuangying', '家居日用', '企业官网联系页'),
+    ('dehua-luzerne', '餐厨用品', '集团官网办公地点与联系页'),
+    ('guangzhou-veryio', '箱包皮具', '企业邮箱 veryio@163.com'),
+    ('guangzhou-kingsons', '箱包皮具', '销售邮箱 sales@kingsons.com'),
+    ('guangzhou-tangpro', '服饰纺织', '业务邮箱 business@tangpro.com，办公电话 020-31007466'),
+    ('guangzhou-garbo', '餐厨用品', '官网在线询盘，企业电话 020-84791380'),
+    ('guangzhou-tigerhead', '家用电池', '国外贸易部电话 020-85531602、020-85539970'),
+    ('foshan-landbond', '家具家装', '佛山狮山总部总机 0757-85768006'),
+    ('foshan-dtc', '家具五金', '官网需求表单，企业邮箱 dtc@dtcdtc.com，电话 0757-25332283'),
+    ('foshan-donlim', '家用电器', '公司总机 0757-25333888'),
+    ('foshan-newpearl', '建筑陶瓷', '集团服务热线 0757-85399939'),
+    ('foshan-monalisa', '建筑陶瓷', '品牌服务热线 400-922-3888'),
+    ('dongguan-crafit', '家具家装', '官网在线留言，企业电话 0769-38913333'),
+    ('dongguan-tuosheng', '服饰纺织', '官网业务联系页，可申请报价或索样'),
+    ('dongguan-huasheng', '玩具礼品', '企业邮箱 Toyhs@qq.com'),
+    ('dongguan-ailaiwu', '箱包收纳', '官网 OEM 业务联系页'),
+    ('dongguan-mingfeng', '包装印刷', '官网合作咨询表单，企业邮箱 info@mingfengdg.com'),
+    ('ningbo-beifa', '文具纸品', '业务电话 0574-56786000，官网供应链合作表单'),
+    ('ningbo-guangbo', '文具纸品', '集团总机 0574-88265555'),
+    ('ningbo-freudenberg', '家居清洁', '公司电话 0574-88270019'),
+    ('ningbo-ledu', '户外休闲', '企业邮箱 info@leduoutdoor.com，官网留言表单'),
+    ('ningbo-soloup', '户外休闲', '官网业务留言表单')
+) AS channels(id, category, method)
+WHERE supplier.id = channels.id;

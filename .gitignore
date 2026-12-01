@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+.runtime/
+server/waimaobang
+/outputs/*
+!/outputs/waimaobang-plan-kQ9RFY/
+/outputs/waimaobang-plan-kQ9RFY/*
+!/outputs/waimaobang-plan-kQ9RFY/外贸网站功能与数据来源规划.xlsx
+/premium-audit.json
